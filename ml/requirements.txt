@@ -1,0 +1,10 @@
+opencv-python
+ultralytics
+torch
+torchvision
+deep-sort-realtime
+faiss-cpu
+numpy
+pandas
+scikit-learn
+scipy

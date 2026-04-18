@@ -1,0 +1,23 @@
+# FastAPI for backend
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Machine Learning & Computer Vision
+opencv-python
+ultralytics
+# Install PyTorch with CUDA support: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+torch
+torchvision
+faiss-cpu  # Can be replaced with faiss-gpu if Linux GPU support is desired
+deep-sort-realtime
+
+# InsightFace (RetinaFace detector + ArcFace recognizer)
+insightface
+onnxruntime-gpu  # GPU-accelerated; use plain 'onnxruntime' for CPU-only
+
+# Data Processing
+numpy
+pandas
+scikit-learn
+

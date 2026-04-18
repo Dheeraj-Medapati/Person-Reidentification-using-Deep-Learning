@@ -1,0 +1,94 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# ===============================
+# ML / Data / Large Files
+# ===============================
+data/
+storage/
+ml/weights/
+*.pth
+*.pt
+*.onnx
+*.tflite
+*.engine
+*.bin
+*.index
+*.zip
+*.whl
+
+# ===============================
+# Media (Videos & Images)
+# ===============================
+# Videos
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+*.mpeg
+*.mpg
+
+# Images
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.tiff
+*.ico
+*.svg
+
+# ===============================
+# Environment
+# ===============================
+.env
+.env.local
+.env.production
+.env.example
+
+# ===============================
+# Node / Frontend
+# ===============================
+node_modules/
+frontend/dist/
+frontend/build/
+.DS_Store
+
+# ===============================
+# IDE / OS
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store
+
+# ===============================
+# Tooling
+# ===============================
+.antigravity/
+*.log
+pip_output.txt
+create_osnet_zip.py
